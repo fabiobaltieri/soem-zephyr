@@ -1,0 +1,8 @@
+config SOEM
+	bool "Simple Open EtherCAT Master Library (SOEM)"
+	default y
+	select POSIX_SYSTEM_INTERFACES
+	select POSIX_TIMERS
+	select POSIX_THREADS
+	help
+	  wip
